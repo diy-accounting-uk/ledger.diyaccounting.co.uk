@@ -9,7 +9,7 @@ The shared conventions at the end of this file apply: plan authority, sub-agents
 This repository is the DIYA Ledger product site at `ledger.diyaccounting.co.uk`: a static site on S3 and CloudFront. The repository holds no site code yet; the task LDG1 scaffolds it.
 
 - Plan: `../submit.diyaccounting.co.uk/PLAN_DIYA_LEDGER_PRODUCT.md`. The work board is `../submit.diyaccounting.co.uk/NEXT.md`.
-- AWS account: `ledger`, in the Workloads OU. SSO profile: `diya-ledger`. The account id is added here when the account exists.
+- AWS account: `ledger` 066689324381, in the Workloads OU. SSO profile: `diya-ledger`. GitHub Actions roles: `ledger-github-actions-role` and `ledger-deployment-role`; the org variable `LEDGER_ACCOUNT_ID`.
 - DNS for the site is in `../root.diyaccounting.co.uk`.
 - Before you work in a sibling repository, invoke its `orient-*` skill.
 - A commit that touches only `.md` files or `.claude/**` goes straight to `main`. Any other change goes through a pull request.
@@ -101,6 +101,7 @@ The `corpus-loom` MCP tools (`search`, `get_document`, `related_entities`) query
 - `diya-spreadsheets` 064390746177: `spreadsheets.diyaccounting.co.uk`.
 - `diya-submit-ci` 367191799875 and `diya-submit-prod` 972912397388: `submit.diyaccounting.co.uk`.
 - `diya-submit-lake` 240256170924: the analytics lake buckets.
+- `diya-ledger` 066689324381: `ledger.diyaccounting.co.uk`.
 - `diya-submit-backup` 914216784828: the cross-account backup vault, in the Backup OU; the other accounts are in the Workloads OU.
 
 Use AWS credentials in this order, and go to the next step only when the step before cannot answer:
