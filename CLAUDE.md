@@ -8,7 +8,7 @@ The shared conventions at the end of this file apply: plan authority, sub-agents
 
 This repository is the DIYA Ledger product site at `ledger.diyaccounting.co.uk`: a static site on S3 and CloudFront. The repository holds no site code yet; the task LDG1 scaffolds it.
 
-- Plan: `../submit.diyaccounting.co.uk/PLAN_DIYA_LEDGER_PRODUCT.md`. The work board is `../submit.diyaccounting.co.uk/NEXT.md`.
+- Plan: `../submit.diyaccounting.co.uk/PLAN_PRODUCT_DIYA_LEDGER.md`. The work board is `../submit.diyaccounting.co.uk/NEXT.md`.
 - AWS account: `ledger` 066689324381, in the Workloads OU. SSO profile: `diya-ledger`. GitHub Actions roles: `ledger-github-actions-role` and `ledger-deployment-role`; the org variable `LEDGER_ACCOUNT_ID`.
 - DNS for the site is in `../root.diyaccounting.co.uk`.
 - Before you work in a sibling repository, invoke its `orient-*` skill.
